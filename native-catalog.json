@@ -1,0 +1,929 @@
+{
+  "brand": "Posh Print",
+  "collection": "Try the Look. \u2014 Runway",
+  "currency": "INR",
+  "bundleDiscountRate": 0.1,
+  "products": {
+    "p-city-knit": {
+      "id": "p-city-knit",
+      "title": "Charcoal Graphic Heavy Hoodie",
+      "category": "apparel",
+      "price": 1999,
+      "isNew": true,
+      "image": "./assets/source-hoodie.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-city-knit__S",
+          "size": "S"
+        },
+        {
+          "id": "p-city-knit__M",
+          "size": "M"
+        },
+        {
+          "id": "p-city-knit__L",
+          "size": "L"
+        },
+        {
+          "id": "p-city-knit__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-city-tee": {
+      "id": "p-city-tee",
+      "title": "Architectural Boxy Graphic Tee",
+      "category": "apparel",
+      "price": 899,
+      "isNew": false,
+      "image": "./assets/source-tshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-city-tee__S",
+          "size": "S"
+        },
+        {
+          "id": "p-city-tee__M",
+          "size": "M"
+        },
+        {
+          "id": "p-city-tee__L",
+          "size": "L"
+        },
+        {
+          "id": "p-city-tee__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-city-orbit": {
+      "id": "p-city-orbit",
+      "title": "Orbit Suede Low Runner",
+      "category": "footwear",
+      "price": 2599,
+      "isNew": true,
+      "image": "./assets/source-tatum-5-orbit-copy.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-city-orbit__40",
+          "size": "40"
+        },
+        {
+          "id": "p-city-orbit__41",
+          "size": "41"
+        },
+        {
+          "id": "p-city-orbit__42",
+          "size": "42"
+        },
+        {
+          "id": "p-city-orbit__43",
+          "size": "43"
+        },
+        {
+          "id": "p-city-orbit__44",
+          "size": "44"
+        },
+        {
+          "id": "p-city-orbit__45",
+          "size": "45"
+        },
+        {
+          "id": "p-city-orbit__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-studio-crew": {
+      "id": "p-studio-crew",
+      "title": "Essential Heavyweight Crewneck",
+      "category": "apparel",
+      "price": 1499,
+      "isNew": true,
+      "image": "./assets/source-sweatshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-studio-crew__S",
+          "size": "S"
+        },
+        {
+          "id": "p-studio-crew__M",
+          "size": "M"
+        },
+        {
+          "id": "p-studio-crew__L",
+          "size": "L"
+        },
+        {
+          "id": "p-studio-crew__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-studio-hoodie": {
+      "id": "p-studio-hoodie",
+      "title": "Star Sigil Fleece Pullover",
+      "category": "apparel",
+      "price": 1999,
+      "isNew": false,
+      "image": "./assets/source-hoodie-black.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-studio-hoodie__S",
+          "size": "S"
+        },
+        {
+          "id": "p-studio-hoodie__M",
+          "size": "M"
+        },
+        {
+          "id": "p-studio-hoodie__L",
+          "size": "L"
+        },
+        {
+          "id": "p-studio-hoodie__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-studio-retro": {
+      "id": "p-studio-retro",
+      "title": "Court Cement Retro Low",
+      "category": "footwear",
+      "price": 2799,
+      "isNew": true,
+      "image": "./assets/source-tatum-5-orbit.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-studio-retro__40",
+          "size": "40"
+        },
+        {
+          "id": "p-studio-retro__41",
+          "size": "41"
+        },
+        {
+          "id": "p-studio-retro__42",
+          "size": "42"
+        },
+        {
+          "id": "p-studio-retro__43",
+          "size": "43"
+        },
+        {
+          "id": "p-studio-retro__44",
+          "size": "44"
+        },
+        {
+          "id": "p-studio-retro__45",
+          "size": "45"
+        },
+        {
+          "id": "p-studio-retro__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-rust-hoodie": {
+      "id": "p-rust-hoodie",
+      "title": "Atelier Varsity Knit Hoodie",
+      "category": "apparel",
+      "price": 1799,
+      "isNew": true,
+      "image": "./assets/source-sweatshirt-plus.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-rust-hoodie__S",
+          "size": "S"
+        },
+        {
+          "id": "p-rust-hoodie__M",
+          "size": "M"
+        },
+        {
+          "id": "p-rust-hoodie__L",
+          "size": "L"
+        },
+        {
+          "id": "p-rust-hoodie__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-rust-tee": {
+      "id": "p-rust-tee",
+      "title": "Heavyweight Layering Tee",
+      "category": "apparel",
+      "price": 899,
+      "isNew": false,
+      "image": "./assets/source-tshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-rust-tee__S",
+          "size": "S"
+        },
+        {
+          "id": "p-rust-tee__M",
+          "size": "M"
+        },
+        {
+          "id": "p-rust-tee__L",
+          "size": "L"
+        },
+        {
+          "id": "p-rust-tee__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-rust-court": {
+      "id": "p-rust-court",
+      "title": "Noir Tumbled Court Low",
+      "category": "footwear",
+      "price": 2499,
+      "isNew": true,
+      "image": "./assets/source-air-jordan-12-retro-copy.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-rust-court__40",
+          "size": "40"
+        },
+        {
+          "id": "p-rust-court__41",
+          "size": "41"
+        },
+        {
+          "id": "p-rust-court__42",
+          "size": "42"
+        },
+        {
+          "id": "p-rust-court__43",
+          "size": "43"
+        },
+        {
+          "id": "p-rust-court__44",
+          "size": "44"
+        },
+        {
+          "id": "p-rust-court__45",
+          "size": "45"
+        },
+        {
+          "id": "p-rust-court__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-gallery-olive": {
+      "id": "p-gallery-olive",
+      "title": "Atelier Bottle-Green Hoodie",
+      "category": "apparel",
+      "price": 1799,
+      "isNew": true,
+      "image": "./assets/source-sweatshirt-plus.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-gallery-olive__S",
+          "size": "S"
+        },
+        {
+          "id": "p-gallery-olive__M",
+          "size": "M"
+        },
+        {
+          "id": "p-gallery-olive__L",
+          "size": "L"
+        },
+        {
+          "id": "p-gallery-olive__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-gallery-sand": {
+      "id": "p-gallery-sand",
+      "title": "Sandstone Minimalist Crew",
+      "category": "apparel",
+      "price": 1499,
+      "isNew": false,
+      "image": "./assets/source-sweatshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-gallery-sand__S",
+          "size": "S"
+        },
+        {
+          "id": "p-gallery-sand__M",
+          "size": "M"
+        },
+        {
+          "id": "p-gallery-sand__L",
+          "size": "L"
+        },
+        {
+          "id": "p-gallery-sand__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-gallery-suede": {
+      "id": "p-gallery-suede",
+      "title": "Orbit Earth Low Sneaker",
+      "category": "footwear",
+      "price": 2599,
+      "isNew": false,
+      "image": "./assets/source-tatum-5-orbit-copy.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-gallery-suede__40",
+          "size": "40"
+        },
+        {
+          "id": "p-gallery-suede__41",
+          "size": "41"
+        },
+        {
+          "id": "p-gallery-suede__42",
+          "size": "42"
+        },
+        {
+          "id": "p-gallery-suede__43",
+          "size": "43"
+        },
+        {
+          "id": "p-gallery-suede__44",
+          "size": "44"
+        },
+        {
+          "id": "p-gallery-suede__45",
+          "size": "45"
+        },
+        {
+          "id": "p-gallery-suede__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-vintage-crew": {
+      "id": "p-vintage-crew",
+      "title": "Gallery Loopback Crewneck",
+      "category": "apparel",
+      "price": 1499,
+      "isNew": true,
+      "image": "./assets/source-sweatshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-vintage-crew__S",
+          "size": "S"
+        },
+        {
+          "id": "p-vintage-crew__M",
+          "size": "M"
+        },
+        {
+          "id": "p-vintage-crew__L",
+          "size": "L"
+        },
+        {
+          "id": "p-vintage-crew__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-vintage-hoodie": {
+      "id": "p-vintage-hoodie",
+      "title": "Heather Vector Graphic Hoodie",
+      "category": "apparel",
+      "price": 1999,
+      "isNew": false,
+      "image": "./assets/source-hoodie.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-vintage-hoodie__S",
+          "size": "S"
+        },
+        {
+          "id": "p-vintage-hoodie__M",
+          "size": "M"
+        },
+        {
+          "id": "p-vintage-hoodie__L",
+          "size": "L"
+        },
+        {
+          "id": "p-vintage-hoodie__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-vintage-court": {
+      "id": "p-vintage-court",
+      "title": "Heritage Cement Retro Low",
+      "category": "footwear",
+      "price": 2799,
+      "isNew": true,
+      "image": "./assets/source-tatum-5-orbit.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-vintage-court__40",
+          "size": "40"
+        },
+        {
+          "id": "p-vintage-court__41",
+          "size": "41"
+        },
+        {
+          "id": "p-vintage-court__42",
+          "size": "42"
+        },
+        {
+          "id": "p-vintage-court__43",
+          "size": "43"
+        },
+        {
+          "id": "p-vintage-court__44",
+          "size": "44"
+        },
+        {
+          "id": "p-vintage-court__45",
+          "size": "45"
+        },
+        {
+          "id": "p-vintage-court__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-noir-tee": {
+      "id": "p-noir-tee",
+      "title": "Monolith Heavyweight Graphic Tee",
+      "category": "apparel",
+      "price": 899,
+      "isNew": true,
+      "image": "./assets/source-tshirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-noir-tee__S",
+          "size": "S"
+        },
+        {
+          "id": "p-noir-tee__M",
+          "size": "M"
+        },
+        {
+          "id": "p-noir-tee__L",
+          "size": "L"
+        },
+        {
+          "id": "p-noir-tee__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-noir-hoodie": {
+      "id": "p-noir-hoodie",
+      "title": "Eclipse Star Heavy Hoodie",
+      "category": "apparel",
+      "price": 1999,
+      "isNew": true,
+      "image": "./assets/source-hoodie-black.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-noir-hoodie__S",
+          "size": "S"
+        },
+        {
+          "id": "p-noir-hoodie__M",
+          "size": "M"
+        },
+        {
+          "id": "p-noir-hoodie__L",
+          "size": "L"
+        },
+        {
+          "id": "p-noir-hoodie__XL",
+          "size": "XL"
+        }
+      ],
+      "description": "Heavyweight editorial fleece and jersey cut in a relaxed boxy drape with reinforced ribbing."
+    },
+    "p-noir-low": {
+      "id": "p-noir-low",
+      "title": "Midnight Leather Court Low",
+      "category": "footwear",
+      "price": 2499,
+      "isNew": false,
+      "image": "./assets/source-air-jordan-12-retro-copy.webp",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "inShop": false,
+      "variants": [
+        {
+          "id": "p-noir-low__40",
+          "size": "40"
+        },
+        {
+          "id": "p-noir-low__41",
+          "size": "41"
+        },
+        {
+          "id": "p-noir-low__42",
+          "size": "42"
+        },
+        {
+          "id": "p-noir-low__43",
+          "size": "43"
+        },
+        {
+          "id": "p-noir-low__44",
+          "size": "44"
+        },
+        {
+          "id": "p-noir-low__45",
+          "size": "45"
+        },
+        {
+          "id": "p-noir-low__46",
+          "size": "46"
+        }
+      ],
+      "description": "Low-top editorial silhouette crafted with layered panels, cushioned cupsole support, and tonal stitching."
+    },
+    "p-acc-tote": {
+      "id": "p-acc-tote",
+      "title": "Heavyweight Ecru Canvas Tote",
+      "category": "accessories",
+      "price": 699,
+      "isNew": true,
+      "image": "./assets/source-tote.webp",
+      "sizes": [
+        "One Size"
+      ],
+      "inShop": true,
+      "variants": [
+        {
+          "id": "p-acc-tote__One Size",
+          "size": "One Size"
+        }
+      ],
+      "description": "Heavyweight unbleached ecru cotton canvas carryall featuring bold Posh Print front typography and reinforced webbing handles."
+    }
+  },
+  "looks": [
+    {
+      "id": "look-1",
+      "index": 1,
+      "title": "The City Edit",
+      "subtitle": "Charcoal Crew Knit, Wide Indigo Denim & Orbit Low",
+      "image640": "./assets/model-1-640.webp",
+      "imageFull": "./assets/original-look-1.webp",
+      "bundleCompareAt": 5497,
+      "bundlePrice": 4947,
+      "items": [
+        {
+          "productId": "p-city-knit",
+          "pin": [
+            49,
+            34
+          ]
+        },
+        {
+          "productId": "p-city-tee",
+          "pin": [
+            44,
+            59
+          ]
+        },
+        {
+          "productId": "p-city-orbit",
+          "pin": [
+            40,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-2",
+      "index": 2,
+      "title": "Studio Day",
+      "subtitle": "Heather Loopback Sweatshirt, Washed Denim & Court Low",
+      "image640": "./assets/model-2-640.webp",
+      "imageFull": "./assets/original-look-2.webp",
+      "bundleCompareAt": 6297,
+      "bundlePrice": 5667,
+      "items": [
+        {
+          "productId": "p-studio-crew",
+          "pin": [
+            50,
+            35
+          ]
+        },
+        {
+          "productId": "p-studio-hoodie",
+          "pin": [
+            55,
+            61
+          ]
+        },
+        {
+          "productId": "p-studio-retro",
+          "pin": [
+            58,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-3",
+      "index": 3,
+      "title": "Studio Day",
+      "subtitle": "Rust Ribbed Knit, Layered White Tee & Noir Low",
+      "image640": "./assets/model-3-640.webp",
+      "imageFull": "./assets/original-look-3.webp",
+      "bundleCompareAt": 5197,
+      "bundlePrice": 4677,
+      "items": [
+        {
+          "productId": "p-rust-hoodie",
+          "pin": [
+            50,
+            36
+          ]
+        },
+        {
+          "productId": "p-rust-tee",
+          "pin": [
+            47,
+            53
+          ]
+        },
+        {
+          "productId": "p-rust-court",
+          "pin": [
+            41,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-4",
+      "index": 4,
+      "title": "Gallery Opening",
+      "subtitle": "Olive Chunky Knit, Brown Tailored Trousers & Suede Low",
+      "image640": "./assets/model-4-640.webp",
+      "imageFull": "./assets/original-look-4.webp",
+      "bundleCompareAt": 5897,
+      "bundlePrice": 5307,
+      "items": [
+        {
+          "productId": "p-gallery-olive",
+          "pin": [
+            50,
+            36
+          ]
+        },
+        {
+          "productId": "p-gallery-sand",
+          "pin": [
+            45,
+            62
+          ]
+        },
+        {
+          "productId": "p-gallery-suede",
+          "pin": [
+            58,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-5",
+      "index": 5,
+      "title": "Gallery Opening",
+      "subtitle": "Boxy White Heavy Tee, Wide Vintage Denim & Retro Low",
+      "image640": "./assets/model-5-640.webp",
+      "imageFull": "./assets/original-look-5.webp",
+      "bundleCompareAt": 6297,
+      "bundlePrice": 5667,
+      "items": [
+        {
+          "productId": "p-vintage-crew",
+          "pin": [
+            50,
+            35
+          ]
+        },
+        {
+          "productId": "p-vintage-hoodie",
+          "pin": [
+            55,
+            62
+          ]
+        },
+        {
+          "productId": "p-vintage-court",
+          "pin": [
+            41,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-6",
+      "index": 6,
+      "title": "Studio Day",
+      "subtitle": "Onyx Crew Tee, Pale Wide Denim & Midnight Leather Low",
+      "image640": "./assets/model-6-640.webp",
+      "imageFull": "./assets/original-look-6.webp",
+      "bundleCompareAt": 5397,
+      "bundlePrice": 4857,
+      "items": [
+        {
+          "productId": "p-noir-tee",
+          "pin": [
+            50,
+            36
+          ]
+        },
+        {
+          "productId": "p-noir-hoodie",
+          "pin": [
+            45,
+            60
+          ]
+        },
+        {
+          "productId": "p-noir-low",
+          "pin": [
+            58,
+            92
+          ]
+        }
+      ]
+    }
+  ]
+}
